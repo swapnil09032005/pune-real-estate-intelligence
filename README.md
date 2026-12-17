@@ -1,5 +1,11 @@
 ﻿# 🏙️ Pune Real Estate Intelligence Platform
 
+## 🚀 Live Application
+
+**Explore the deployed application:**
+
+[Open Pune Real Estate Intelligence Platform](https://pune-real-estate-intelligence-yymkn23ryh7efv2dzpy8z4.streamlit.app/)
+
 ### Data-Driven Property Price Prediction, Market Analytics & Society Recommendations
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
